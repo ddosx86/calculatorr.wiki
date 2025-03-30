@@ -1,0 +1,8 @@
+Welcome to the calculatorr wiki!
+# why
+this is my first real project in python and it's also the first time i use git.
+so i think about made a calculator fully usable on a linux/unix terminal 
+## how to install
+just go ""
+### if you find bug
+contact me here ddosx86@gmail.com
