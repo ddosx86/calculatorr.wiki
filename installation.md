@@ -37,4 +37,4 @@ after this do this
 
 and finally you can run it with this command
 
-`python3 calc.py`
+`python3 calculatorr.py`
