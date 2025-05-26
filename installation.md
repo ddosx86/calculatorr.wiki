@@ -17,24 +17,46 @@ install python if it isn't already made
 
 `sudo apt install python3`
 
-then configure your python venv
+then run the installation program
+
+`./installer`
+
+if it didn't work do it manually:
+
+`mkdir ~/.local/bin`
+
+`mv calculatorr ~/.local/bin/calculatorr`
+
+`mv logo.txt ~/.local/bin/logo.txt`
+
+`mv help.txt ~/.local/bin/logo.txt`
+
+`mv requirements.txt ~/.local/bin/requirements.txt`
+
+`cd ~/.local/bin`
 
 `python3 -m venv venv`
 
-activate it
-
 `source venv/bin/activate`
-
-then install dependencie
 
 `pip install -r requirements.txt`
 
-after this do this
-
 `deactivate`
+
+`rm requirements.txt`
+
+`cd`
+
+`echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.zshrc`
+here ~/.zshrc is a exemple just put your shell configuration file
+
+`source ~/.zshrc`
+here too
+
+congratulation you have install calculatorr 
 
 ### first run
 
 and finally you can run it with this command
 
-`python3 calculatorr.py`
+`calculatorr`
